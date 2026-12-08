@@ -32,14 +32,14 @@ public partial class MainPage : ContentPage
         WiekLabel.Text = ((int)WiekSlider.Value).ToString();
     }
 
-    // Zmiana wieku podczas przesuwania suwaka
+
     private void WiekSlider_ValueChanged(
         object sender, ValueChangedEventArgs e)
     {
         WiekLabel.Text = ((int)e.NewValue).ToString();
     }
 
-    // Wyświetlenie danych po kliknięciu przycisku
+
     private async void OKButton_Clicked(
         object sender, EventArgs e)
     {
